@@ -1,0 +1,82 @@
+---
+export interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "The Kiwanis Club of San Bernardino - Improving the world one child and one community at a time." } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title} | Kiwanis Club of San Bernardino</title>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+  </head>
+  <body class="min-h-screen bg-white text-gray-900">
+    <header class="bg-blue-900 text-white shadow-lg">
+      <nav class="container mx-auto px-4 py-4">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-3">
+            <div class="text-2xl font-bold">Kiwanis Club of San Bernardino</div>
+          </div>
+          <div class="hidden md:flex space-x-6">
+            <a href="/" class="hover:text-yellow-300 transition-colors">Home</a>
+            <a href="/about" class="hover:text-yellow-300 transition-colors">About</a>
+            <a href="/events" class="hover:text-yellow-300 transition-colors">Events</a>
+            <a href="/service-projects" class="hover:text-yellow-300 transition-colors">Service</a>
+            <a href="/membership" class="hover:text-yellow-300 transition-colors">Membership</a>
+            <a href="/news" class="hover:text-yellow-300 transition-colors">News</a>
+            <a href="/contact" class="hover:text-yellow-300 transition-colors">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 mt-16">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Kiwanis Club of San Bernardino</h3>
+            <p class="text-gray-300">Improving the world one child and one community at a time.</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+            <ul class="space-y-2 text-gray-300">
+              <li><a href="/membership" class="hover:text-white">Join Our Club</a></li>
+              <li><a href="/events" class="hover:text-white">Upcoming Events</a></li>
+              <li><a href="/service-projects" class="hover:text-white">Service Projects</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Contact</h3>
+            <div class="text-gray-300">
+              <p>Meeting Location: TBD</p>
+              <p>Meeting Time: TBD</p>
+            </div>
+          </div>
+        </div>
+        <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+          <p>&copy; 2024 Kiwanis Club of San Bernardino. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

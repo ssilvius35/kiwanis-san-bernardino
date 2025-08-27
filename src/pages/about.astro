@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="About Us" description="Learn about the Kiwanis Club of San Bernardino, our history, mission, and the dedicated volunteers who serve our community.">
+  <div class="py-16">
+    <div class="container mx-auto px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-center mb-8">About Our Club</h1>
+      
+      <div class="max-w-4xl mx-auto">
+        <div class="prose prose-lg mx-auto mb-12">
+          <p class="text-xl text-gray-600 leading-relaxed">
+            The Kiwanis Club of San Bernardino is part of Kiwanis International, a global organization of volunteers 
+            dedicated to improving the world one child and one community at a time.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <h2 class="text-3xl font-bold mb-6">Our History</h2>
+            <p class="text-gray-600 mb-4">
+              Founded in 1915 in Detroit, Michigan, Kiwanis International has grown into a worldwide organization 
+              with clubs in more than 80 nations and geographic areas.
+            </p>
+            <p class="text-gray-600">
+              The Kiwanis Club of San Bernardino continues this proud tradition of service, focusing on the 
+              unique needs of our local community while supporting children worldwide.
+            </p>
+          </div>
+          <div class="bg-gray-100 h-64 rounded-lg flex items-center justify-center">
+            <p class="text-gray-500">Historical photo placeholder</p>
+          </div>
+        </div>
+
+        <div class="bg-blue-50 rounded-lg p-8 mb-12">
+          <h2 class="text-3xl font-bold text-center mb-6">Our Mission</h2>
+          <blockquote class="text-xl text-center text-gray-700 italic">
+            "Kiwanis is a global organization of volunteers dedicated to improving the world one child and one community at a time."
+          </blockquote>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+          <div class="text-center">
+            <div class="bg-blue-100 w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-3xl text-blue-600">👥</span>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Fellowship</h3>
+            <p class="text-gray-600">Building lasting friendships through service</p>
+          </div>
+          <div class="text-center">
+            <div class="bg-yellow-100 w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-3xl text-yellow-600">🎯</span>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Service</h3>
+            <p class="text-gray-600">Making a positive impact in our community</p>
+          </div>
+          <div class="text-center">
+            <div class="bg-green-100 w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-3xl text-green-600">🌟</span>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Leadership</h3>
+            <p class="text-gray-600">Developing leaders for tomorrow</p>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <h2 class="text-3xl font-bold mb-6">Join Our Mission</h2>
+          <p class="text-lg text-gray-600 mb-8">
+            Ready to make a difference in San Bernardino? We welcome new members who share our passion for service.
+          </p>
+          <a href="/membership" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition-colors">
+            Learn About Membership
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
